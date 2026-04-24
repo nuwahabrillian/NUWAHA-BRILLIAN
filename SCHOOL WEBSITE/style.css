@@ -1,0 +1,53 @@
+body{
+    font-family: arial;
+    margin: 0;
+}
+/*navbar*/
+nav{
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    
+}
+/*sections*/
+sections{
+padding: 30px;
+}
+/*hero*/
+.hero{
+    background: lightblue;
+    text-align: center;
+    padding: 50px;
+}
+/*table*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th,td{
+    padding: 10px;
+    text-align: left;
+}
+/*form*/
+input,textarea{
+    width: 100%;
+    padding: 8px;
+}
+/*footer*/
+footer{
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
